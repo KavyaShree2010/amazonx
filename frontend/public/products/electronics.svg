@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Electronics Product Image</title>
+  <desc id="desc">Stylized electronics placeholder artwork</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" fill="url(#bg)"/>
+  <rect x="180" y="230" width="540" height="340" rx="36" fill="#0b1222" stroke="#60a5fa" stroke-width="10"/>
+  <rect x="240" y="290" width="420" height="220" rx="22" fill="#111827"/>
+  <circle cx="450" cy="400" r="58" fill="#1d4ed8"/>
+  <circle cx="450" cy="400" r="28" fill="#bfdbfe"/>
+  <rect x="310" y="620" width="280" height="28" rx="14" fill="#93c5fd"/>
+  <text x="450" y="730" text-anchor="middle" font-size="54" font-family="Segoe UI, Arial, sans-serif" fill="#dbeafe">ELECTRONICS</text>
+</svg>

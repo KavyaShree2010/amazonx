@@ -1,0 +1,18 @@
+# Node / Next.js
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+# Java / Maven
+target/
+.mvn/wrapper/maven-wrapper.jar
+# IDE
+.metadata/
+.settings/
+.classpath
+.project
+.idea/
+.vscode/
+# Secrets
+.env
+.env*.local
